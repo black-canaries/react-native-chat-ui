@@ -1,0 +1,17 @@
+src
+node_modules
+.git
+.gitignore
+.eslintrc.js
+.prettierrc
+tsconfig.json
+tsconfig.build.json
+vitest.config.ts
+**/*.test.ts
+**/*.spec.ts
+**/__tests__
+.DS_Store
+*.log
+coverage
+.idea
+.vscode
